@@ -14,12 +14,13 @@ This project solves that problem by building an AI-powered Email Triage Agent th
  It’s not just automation—it’s a fully autonomous system that thinks, decides, and acts.
 
 ## 💡 Key Features
-📩 Smart Email Fetching – Retrieves real-time emails using Gmail API
-🧠 AI Priority Classification – Categorizes emails as High, Medium, or Low
-✍️ Draft Reply Generation – Creates professional responses instantly
-📅 Automatic Scheduling – Blocks time in Google Calendar for urgent emails
-🔐 Secure Authentication – OAuth 2.0 for safe access
-⚡ Batch Processing – Handles multiple emails efficiently
+
+- Smart Email Fetching – Retrieves real-time emails using Gmail API
+- AI Priority Classification – Categorizes emails as High, Medium, or Low
+- Draft Reply Generation – Creates professional responses instantly
+- Automatic Scheduling – Blocks time in Google Calendar for urgent emails
+- Secure Authentication – OAuth 2.0 for safe access
+- Batch Processing – Handles multiple emails efficiently
 
 ## 🧠 How It Works
 - Fetch emails from Gmail
