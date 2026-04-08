@@ -13,7 +13,6 @@ This project solves that problem by building an AI-powered Email Triage Agent th
 
  It’s not just automation—it’s a fully autonomous system that thinks, decides, and acts.
 
-
 ## 💡 Key Features
 📩 Smart Email Fetching – Retrieves real-time emails using Gmail API
 🧠 AI Priority Classification – Categorizes emails as High, Medium, or Low
@@ -22,8 +21,6 @@ This project solves that problem by building an AI-powered Email Triage Agent th
 🔐 Secure Authentication – OAuth 2.0 for safe access
 ⚡ Batch Processing – Handles multiple emails efficiently
 
-
-
 ## 🧠 How It Works
 - Fetch emails from Gmail
 - Analyze content using LLM via OpenRouter
@@ -31,8 +28,6 @@ This project solves that problem by building an AI-powered Email Triage Agent th
 - Generate draft replies
 - Schedule tasks for urgent emails
 - Display output to the user
-
-
   
 ## 🏗️ Architecture
 
@@ -49,8 +44,6 @@ OpenRouter API (LLM – GPT/Claude/Mixtral)
 ↓  
 Output (Priority Classification + Draft Reply + Scheduled Tasks)
 
-
-
 ## 🚀 Why This Project?
 
 Unlike traditional email tools that only filter or label messages, this system:
@@ -61,26 +54,19 @@ Unlike traditional email tools that only filter or label messages, this system:
 
 This makes it a true AI agent, not just a tool.
 
-
 ## 🌍 Impact
 - Saves hours of manual email management
 - Reduces stress and missed deadlines
 - Improves productivity for professionals and teams
 
- 
-
 ## 📌 Future Improvements
-Real-time notifications
-Multi-platform email support
-Voice assistant integration
-Advanced personalization
-
- 
+- Real-time notifications
+- Multi-platform email support
+- Voice assistant integration
+- Advanced personalization
 
 ## 🤝 Contribution
 Feel free to fork, contribute, and improve the project!
-
-
 
 ## 🌐 Connect With Me
 
