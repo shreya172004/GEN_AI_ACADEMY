@@ -129,10 +129,6 @@ Body: {email['body']}"""
         print("❌ EXCEPTION:", e)
         return "ERROR: Failed to analyze email"
 
-
-# ================================
-# CALENDAR BLOCK
-# ================================
 def block_calendar_time(calendar, subject):
     now = datetime.datetime.utcnow()
 
@@ -149,10 +145,6 @@ def block_calendar_time(calendar, subject):
     calendar.events().insert(calendarId='primary', body=event).execute()
     print(f"📅 Calendar block created for: {subject[:40]}")
 
-
-# ================================
-# MAIN
-# ================================
 def main():
     print(" Email Triage Agent Starting...\n")
 
